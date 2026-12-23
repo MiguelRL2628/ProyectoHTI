@@ -8,7 +8,7 @@ ARCHIVO = "control_residuos.csv"
 CONTENEDORES = ["Orgánico", "Plástico", "Papel"]
 COLORES = {"Orgánico": "green", "Plástico": "blue", "Papel": "gray"}
 DIAS_SEMANA = 5          # días de la semana que se simulan
-N_SIMULACIONES = 1000    # número de semanas simuladas
+N_SIMULACIONES = 48    # número de semanas simuladas
 
 
 def simular(datos, capacidad, dias_entre_vaciados=DIAS_SEMANA, n=N_SIMULACIONES):
